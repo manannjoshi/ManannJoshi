@@ -20,7 +20,7 @@ Coding since I was 12. Currently working through C fundamentals at NCU.
 
 ### Right now
 
-Working through C fundamentals in college, pushing to [`learningc`](https://github.com/manannjoshi/learningc) mostly.
+Working through C fundamentals in college, pushing to [`FOCP-1_C_Programming_Workspace`](https://github.com/manannjoshi/FOCP-1_C_Programming_Workspace) mostly.
 
 ---
 
