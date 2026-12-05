@@ -11,8 +11,6 @@ Coding since I was 12. Currently working through C fundamentals at NCU.
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 </div>
 
@@ -20,15 +18,15 @@ Coding since I was 12. Currently working through C fundamentals at NCU.
 
 ### Right now
 
-Working through C fundamentals in college, pushing to [`FOCP-1_C_Programming_Workspace`](https://github.com/manannjoshi/FOCP-1_C_Programming_Workspace) mostly.
+Learning C and pushing the code to [`FOCP-1_C_Programming_Workspace`](https://github.com/manannjoshi/FOCP-1_C_Programming_Workspace) 
 
 ---
 
 ### Shipped
 
-> **[Portfolio Site](manan.is-a.dev)**: hand-built `HTML` and `CSS`, own domain at [manan.is-a.dev](https://manan.is-a.dev). Second one I've built from scratch.
+> **[Portfolio Site](manan.is-a.dev)**: hand-built `HTML` and `CSS`, own domain at [manan.is-a.dev](https://manan.is-a.dev). Build myself
 
-> **[Password Generator](https://github.com/manannjoshi/Password-Generator)**: Python, `secrets` lib, compiled to a Windows `.exe`, released via GitHub Actions.
+> **[Homelab](https://github.com/manannjoshi/homelab)**: Learning about linux and servers while making my own homelab.
 
 > **[T-Rex Runner](https://github.com/manannjoshi/trex)**: the Chrome dino game, remade in JS with `p5.js`.
 
