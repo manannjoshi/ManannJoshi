@@ -2,7 +2,7 @@
 
 # Hi, I am Manan Joshi
 
-Coding since I was 12. Currently working through C fundamentals at NCU.
+Coding since I was 12. Currently working learning C and C++ at NCU.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-manan.is--a.dev-000?style=for-the-badge)](https://manan.is-a.dev)
 
